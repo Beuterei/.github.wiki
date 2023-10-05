@@ -36,6 +36,7 @@ Not specified rules means I use the default.
 | ------------------------------------------------------------------ | ------ |
 | `Require a pull request before merging`                            | `true` |
 | `Dismiss stale pull request approvals when new commits are pushed` | `true` |
+| `Require review from Code Owners`                                  | `true` |
 | `Require status checks to pass before merging`                     | `true` |
 | `Require branches to be up to date before merging`                 | `true` |
 | `Require conversation resolution before merging`                   | `true` |
